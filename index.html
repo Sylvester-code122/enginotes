@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering made simple | EngiNotes</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <div class="container bar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="42" height="40">
+        <span>Engi<span class="green">Notes</span></span>
+      </a>
+      <button id="menu" type="button" aria-controls="links" aria-expanded="false">Menu</button>
+      <nav id="links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="notes.html">Study notes</a>
+        <a href="quiz.html">Practice quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container intro">
+        <div>
+          <h1>Engineering<br><span class="green">made <span class="underline">simple.</span></span></h1>
+          <p>Short notes, worked examples and a quick quiz for first-year engineering students.</p>
+          <div class="buttons">
+            <a class="button" href="#topics">
+              <img src="images/book.svg" alt="" width="20" height="20">Explore topics
+            </a>
+            <a class="button secondary" href="quiz.html">
+              <img src="images/pencil.svg" alt="" width="20" height="20">Take the quiz
+            </a>
+          </div>
+        </div>
+        <img class="hero-image" src="images/engineering.webp" alt="A hard hat on two textbooks beside a gear, a pencil and a set square">
+      </div>
+    </section>
+
+    <section class="container topics" id="topics">
+      <h2>Study topics</h2>
+      <div class="grid">
+        <a class="card" href="notes.html#forces">
+          <img class="blue" src="images/mechanics.svg" alt="A force pushing a loaded trolley">
+          <h3>Forces and motion</h3>
+          <p>How does mass affect acceleration?</p>
+        </a>
+
+        <a class="card" href="notes.html#electricity">
+          <img class="yellow" src="images/electricity.svg" alt="A battery connected to a light bulb">
+          <h3>Basic electricity</h3>
+          <p>Use Ohm’s law to find the current in a circuit.</p>
+        </a>
+
+        <a class="card" href="notes.html#drawing">
+          <img class="mint" src="images/drawing.svg" alt="A drawing compass and a set square">
+          <h3>Engineering drawing</h3>
+          <p>Read a scale and find the actual length of a part.</p>
+        </a>
+
+        <a class="card" href="notes.html#density">
+          <img class="purple" src="images/density.svg" alt="Two blocks of different materials with the same volume">
+          <h3>Materials and density</h3>
+          <p>Why do equal-sized blocks have different masses?</p>
+        </a>
+
+        <a class="card" href="notes.html#power">
+          <img class="peach" src="images/power.svg" alt="A hoist lifting a crate">
+          <h3>Work and power</h3>
+          <p>Compare two machines lifting the same load.</p>
+        </a>
+
+        <a class="card" href="notes.html#pressure">
+          <img class="aqua" src="images/water.svg" alt="A water tank with a pressure gauge">
+          <h3>Fluid pressure</h3>
+          <p>Find out why water pressure increases with depth.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container bar">
+      <span>&copy; 2026 EngiNotes</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

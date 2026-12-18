@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study notes | EngiNotes</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <div class="container bar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="42" height="40">
+        <span>Engi<span class="green">Notes</span></span>
+      </a>
+      <button id="menu" type="button" aria-controls="links" aria-expanded="false">Menu</button>
+      <nav id="links">
+        <a href="index.html">Home</a>
+        <a href="notes.html" aria-current="page">Study notes</a>
+        <a href="quiz.html">Practice quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container reading">
+    <h1>Study <span class="green">notes</span></h1>
+    <p>Choose a topic to see the formula and a worked example.</p>
+    <nav class="contents" aria-label="Topics">
+      <a href="#forces">Forces and motion</a>
+      <a href="#electricity">Basic electricity</a>
+      <a href="#drawing">Engineering drawing</a>
+      <a href="#density">Materials and density</a>
+      <a href="#power">Work and power</a>
+      <a href="#pressure">Fluid pressure</a>
+    </nav>
+
+    <section id="forces">
+      <h2>Forces and motion</h2>
+      <p>Acceleration is the rate at which velocity changes. Push an empty trolley and a full one with the same net force. The heavier trolley accelerates less.</p>
+      <p class="formula"><strong>F = m × a</strong> Net force (N) equals mass (kg) times acceleration (m/s²).</p>
+      <h3>Example</h3>
+      <p>A 6 kg trolley accelerates at 2 m/s². What net force acts on it?</p>
+      <p>F = 6 × 2 = <strong>12 N</strong> in the direction of acceleration.</p>
+    </section>
+
+    <section id="electricity">
+      <h2>Basic electricity</h2>
+      <p>Current is the rate of flow of electric charge. A resistor opposes that flow. At a fixed voltage, a larger resistance gives a smaller current.</p>
+      <p class="formula"><strong>V = I × R</strong> For a resistor with constant resistance, Ohm’s law gives voltage (V) as current (A) times resistance (Ω).</p>
+      <h3>Example</h3>
+      <p>A 4 Ω resistor has 12 V across it. What current flows through it?</p>
+      <p>Divide both sides by R. The current is I = V ÷ R = 12 ÷ 4 = <strong>3 A</strong>.</p>
+    </section>
+
+    <section id="drawing">
+      <h2>Engineering drawing</h2>
+      <p>A scale drawing lets a large object fit on paper. At a scale of 1:20, every 1 cm on the drawing represents 20 cm on the real object.</p>
+      <p class="formula"><strong>Actual length = drawing length × n</strong> This works for a scale of 1:n. Use the same unit for both lengths.</p>
+      <h3>Example</h3>
+      <p>A beam measures 8 cm on a plan drawn at 1:50. How long is the real beam?</p>
+      <p>Actual length = 8 × 50 = 400 cm. Divide by 100 to get <strong>4 m</strong>.</p>
+    </section>
+
+    <section id="density">
+      <h2>Materials and density</h2>
+      <p>Density tells you how much mass fits into a given volume. A solid steel block has more mass than a wooden block of the same size because steel is denser.</p>
+      <p class="formula"><strong>ρ = m ÷ V</strong> Density (kg/m³) equals mass (kg) divided by volume (m³). The Greek letter ρ is called rho.</p>
+      <h3>Example</h3>
+      <p>A piece of wood has a mass of 4 kg and a volume of 0.005 m³. Find its density.</p>
+      <p>ρ = 4 ÷ 0.005 = <strong>800 kg/m³</strong>.</p>
+    </section>
+
+    <section id="power">
+      <h2>Work and power</h2>
+      <p>Work is energy transferred by a force moving an object. Power tells you how fast work is done. A hoist that lifts the same load through the same height in half the time delivers twice the average power.</p>
+      <p class="formula"><strong>P = W ÷ t</strong> Average power in watts (W) equals work done in joules (J) divided by time in seconds (s).</p>
+      <h3>Example</h3>
+      <p>A hoist does 600 J of work in 12 seconds. Find its average power.</p>
+      <p>P = 600 ÷ 12 = <strong>50 W</strong>. In 6 seconds the same work would need 100 W.</p>
+    </section>
+
+    <section id="pressure">
+      <h2>Fluid pressure</h2>
+      <p>The deeper you go in still water, the more water there is above you. Its weight creates extra pressure.</p>
+      <p class="formula"><strong>p = ρ × g × h</strong> The increase in pressure (Pa) from the surface to depth h equals fluid density (kg/m³) times gravitational acceleration (m/s²) times depth (m).</p>
+      <h3>Example</h3>
+      <p>How much extra pressure is there 2 m below the water surface? Use ρ = 1,000 kg/m³ and round g to 10 m/s².</p>
+      <p>p = 1,000 × 10 × 2 = <strong>20,000 Pa</strong>, or 20 kPa.</p>
+    </section>
+
+    <a class="button" href="quiz.html">Take the quiz</a>
+  </main>
+
+  <footer>
+    <div class="container bar">
+      <span>&copy; 2026 EngiNotes</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice quiz | EngiNotes</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <div class="container bar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="42" height="40">
+        <span>Engi<span class="green">Notes</span></span>
+      </a>
+      <button id="menu" type="button" aria-controls="links" aria-expanded="false">Menu</button>
+      <nav id="links">
+        <a href="index.html">Home</a>
+        <a href="notes.html">Study notes</a>
+        <a href="quiz.html" aria-current="page">Practice quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container reading">
+    <h1>Practice <span class="green">quiz</span></h1>
+    <p>Try one question per topic. Enter numbers only, without commas or units. You can check the <a href="notes.html">study notes</a> if you get stuck.</p>
+    <noscript>Turn on JavaScript to check your answers.</noscript>
+
+    <form id="quiz">
+      <section>
+        <h2>1. Forces and motion</h2>
+        <label for="force">A 5 kg trolley accelerates at 3 m/s². Find the magnitude of the net force in newtons.</label>
+        <input id="force" aria-describedby="force-result" type="number" step="any" inputmode="decimal" required> N
+        <p class="feedback" id="force-result"></p>
+      </section>
+
+      <section>
+        <h2>2. Basic electricity</h2>
+        <label for="current">A 6 Ω resistor has 9 V across it. What is the current in amperes?</label>
+        <input id="current" aria-describedby="current-result" type="number" step="any" inputmode="decimal" required> A
+        <p class="feedback" id="current-result"></p>
+      </section>
+
+      <section>
+        <h2>3. Engineering drawing</h2>
+        <label for="length">A shaft measures 7 cm on a 1:10 drawing. What is its actual length in centimetres?</label>
+        <input id="length" aria-describedby="length-result" type="number" step="any" inputmode="decimal" required> cm
+        <p class="feedback" id="length-result"></p>
+      </section>
+
+      <section>
+        <h2>4. Materials and density</h2>
+        <label for="density">A block has a mass of 6 kg and a volume of 0.003 m³. What is its density in kilograms per cubic metre?</label>
+        <input id="density" aria-describedby="density-result" type="number" step="any" inputmode="decimal" required> kg/m³
+        <p class="feedback" id="density-result"></p>
+      </section>
+
+      <section>
+        <h2>5. Work and power</h2>
+        <label for="power">A motor does 800 J of work in 10 seconds. What is its average power in watts?</label>
+        <input id="power" aria-describedby="power-result" type="number" step="any" inputmode="decimal" required> W
+        <p class="feedback" id="power-result"></p>
+      </section>
+
+      <section>
+        <h2>6. Fluid pressure</h2>
+        <label for="pressure">Find the extra pressure in pascals at a depth of 3 m in water. Use ρ = 1,000 kg/m³ and g = 10 m/s².</label>
+        <input id="pressure" aria-describedby="pressure-result" type="number" step="any" inputmode="decimal" required> Pa
+        <p class="feedback" id="pressure-result"></p>
+      </section>
+
+      <div class="buttons">
+        <button class="button" type="submit">Check answers</button>
+        <button class="button secondary" type="reset">Start over</button>
+      </div>
+      <p id="score" role="status"></p>
+    </form>
+  </main>
+
+  <footer>
+    <div class="container bar">
+      <span>&copy; 2026 EngiNotes</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
