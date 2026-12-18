@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 132" fill="none" stroke="#102340" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+  <!-- A water tank and a pressure gauge -->
+  <path d="M49 20v88q0 6 6 6h98q6 0 6-6V20z" fill="white"/>
+  <path fill="#7bd8f7" d="M49 48q12-10 25 0t25 0 25 0 35 0v60q0 6-6 6H55q-6 0-6-6z"/>
+  <path d="M50 80q20-9 36 0t36 0 36-2v30q0 5-6 5H55q-5 0-5-5z" fill="#559ce9" stroke="none"/>
+  <path d="M49 33h12m-12 15h8m-8 15h12m-12 15h8m-8 15h12M34 114h164"/>
+  <path d="M158 94h26V67" stroke-width="12"/>
+  <path d="M160 94h24V67" stroke-width="6" stroke="#bfd1df" stroke-linecap="butt"/>
+  <circle cx="184" cy="49" r="29" fill="#a0bcd8"/>
+  <circle cx="184" cy="49" r="22" fill="white" stroke-width="2.5"/>
+  <path d="M168 49h3m2-12 2 3m9-7v3m11 1-2 3m7 9h-3" stroke-width="2.3"/>
+  <path d="M184 54l8-13" stroke="#f25837" stroke-width="4"/>
+  <circle cx="184" cy="54" r="3" fill="#102340"/>
+  <path d="M93 14q-22 26 0 26t0-26z" fill="#83def4"/>
+  <path d="M80 81v15m-6-6 6 6 6-6m28-34v15m-6-6 6 6 6-6"/>
+</svg>

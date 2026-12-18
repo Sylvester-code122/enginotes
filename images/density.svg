@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 132" fill="none" stroke="#102340" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Blocks of the same size made from two materials -->
+  <path d="M13 109h210m-175 7h31m99 0h14" stroke-width="2.5"/>
+  <path fill="#b6a8fb" d="M33 48l24-17h57v60l-24 18H33z"/>
+  <path fill="#dbcfff" d="M33 48l24-17h57L90 48z"/>
+  <path fill="#9178df" d="M90 48l24-17v60l-24 18z"/>
+  <path d="M43 57v20m0 9v4m34 9 6-6m-14 6 14-14" stroke-width="2"/>
+  <path fill="#ffcb72" d="M127 48l24-17h57v60l-24 18h-57z"/>
+  <path fill="#ffebae" d="M127 48l24-17h57l-24 17z"/>
+  <path fill="#ee9253" d="M184 48l24-17v60l-24 18z"/>
+  <path d="M127 63q13-8 26-2t30-3m-56 30q24-38 46-19l10 5m-55 25q13-4 19-15c13-18 23-3 37 2m-37 23q11-15 22-8" stroke-width="2.4"/>
+  <ellipse cx="163" cy="88" rx="8" ry="5" stroke-width="2"/>
+  <path d="M119 16v7m-13-10 3 6m23-6-4 6"/>
+</svg>

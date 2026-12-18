@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 132" fill="none" stroke="#102340" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A loaded trolley with a horizontal force -->
+  <path d="M25 113h185m7 0h9M24 63h25M38 49h18M12 77h33m-10 11h20" stroke-width="2.5"/>
+  <path d="M77 85V32l26-12h73v65z" fill="#86b9ff"/>
+  <path fill="#528de4" d="M77 32h74v53H77z"/>
+  <path fill="#bcdcff" d="M77 32l26-12h73l-25 12z"/>
+  <path d="M151 85l25-12V20l-25 12z" fill="#4782ce"/>
+  <path d="M106 49V32l26-12h15l-26 12v17l-7-4z" fill="#fff5cc" stroke-width="2.3"/>
+  <path d="M86 72h16m-16 5h10" stroke-width="2"/>
+  <path fill="#ffcb39" d="M64 83h115a5 5 0 0 1 0 10H64a5 5 0 0 1 0-10z"/>
+  <circle cx="86" cy="103" r="10" fill="#344765"/><circle cx="155" cy="103" r="10" fill="#344765"/>
+  <circle cx="86" cy="103" r="4" fill="white"/><circle cx="155" cy="103" r="4" fill="white"/>
+  <path fill="#ff8255" d="M157 50h42V38l24 18-24 18V62h-42z"/>
+  <path d="M54 23l7 7m-13 1 6 3m11-17 2 7" stroke-width="2.6"/>
+</svg>

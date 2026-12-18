@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 132" fill="none" stroke="#102340" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A workshop hoist lifting a load -->
+  <path d="M66 9h106m-18 0v18M87 9v18M65 108H48m144 0h-15m-61-48L78 83m38-23 38 23"/>
+  <path d="M113 43v8c-12 4-3 20 6 14 3-2 4-6 3-9" stroke-width="5"/>
+  <path fill="#ff8458" d="M73 23h86v9l-17 15H90L73 32z"/>
+  <path d="M88 24l10 22m13-22 10 22m13-22 9 20" stroke-width="6"/>
+  <rect x="73" y="82" width="86" height="36" rx="4" fill="#ffca5a"/>
+  <path d="M74 90h84M74 110h84M88 82v36m56-36v36m-56-28 56 20m0-20-56 20" stroke-width="2.4"/>
+  <path fill="#49c6a1" d="M189 88V60h-12l18-23 18 23h-12v28z"/>
+  <path d="M49 55v32m-13-18v23m25-47v18M191 96v6m10-6v13" stroke-width="2.5"/>
+</svg>
